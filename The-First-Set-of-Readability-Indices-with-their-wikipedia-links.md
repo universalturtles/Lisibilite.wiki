@@ -68,6 +68,7 @@ The output value when greater than 10, it means the number of years of education
 ### Important Learnings
 * Estimates the years of formal education a person needs to understand the text on the first reading.
 * Commonly used to confirm that text can be read easily by the intended audience.
+* A word should be categorized as 'complex' if it contains three or more syllables. Proper nouns, familiar jargons, compound words, and common suffixes like -es, -ed, -ing etc., should not be counted as complex.
 * Texts for a wide audience generally need a fog index less than 12. 
 * Texts requiring near-universal understanding generally need an index less than 8.
 * Limitation - While the fog index is a good sign of hard-to-read text, it has limits. Not all complex words are difficult. For example, "interesting" is not generally thought to be a difficult word, although it has four syllables. A short word can be difficult if it is not used very often by most people. The frequency with which words are in normal use affects the readability of text.
