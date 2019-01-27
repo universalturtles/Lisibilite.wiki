@@ -43,6 +43,9 @@
 |30.0–0.0|	College graduate|	Very difficult to read. Best understood by university graduates.|
 
 ## The Flesch-Kincaid Grade Level (Alg# 2)
+**Extensive Reading from the Source Article**
+> https://apps.dtic.mil/dtic/tr/fulltext/u2/a006655.pdf
+
 ### Important Learnings
 * Extensively used in Education.
 * Unlike FRES, provides a US School grade level instead of score.
