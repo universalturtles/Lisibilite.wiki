@@ -7,10 +7,12 @@
 |Abbr| Full Form|Applicable Algo #|
 | ---- |-----|-----|
 |FRES |Flesch Reading Ease Score|1|
-|TW|Total Words|1,2|
-|TSe|Total Sentences|1,2|
-|TSy|Total Syllables|1,2|
+|TW|Total Words|1,2,3|
+|TSe|Total Sentences|1,2,3|
+|TSy|Total Syllables|1,2,3|
+|TCW|Total Complex Words|3|
 |FKGL|Flesch-Kincaid Grade Level|2|
+|GFI|Gunning Fog Index|3|
 
 
 
@@ -61,6 +63,17 @@ The output value when greater than 10, it means the number of years of education
 
 # The Fog Scale (Gunning FOG Formula)
 > https://en.wikipedia.org/wiki/Gunning_fog_index
+
+## The Gunning Fog Index (Alg# 3)
+### Important Learnings
+* Estimates the years of formal education a person needs to understand the text on the first reading.
+* Commonly used to confirm that text can be read easily by the intended audience.
+* Texts for a wide audience generally need a fog index less than 12. 
+* Texts requiring near-universal understanding generally need an index less than 8.
+* Limitation - While the fog index is a good sign of hard-to-read text, it has limits. Not all complex words are difficult. For example, "interesting" is not generally thought to be a difficult word, although it has four syllables. A short word can be difficult if it is not used very often by most people. The frequency with which words are in normal use affects the readability of text.
+
+### Score Calculation
+`GFI = 0.4 * [ (TW / TSe) + 100 * (TCW / TW) ]`
 
 # The SMOG Index.
 > https://en.wikipedia.org/wiki/SMOG
