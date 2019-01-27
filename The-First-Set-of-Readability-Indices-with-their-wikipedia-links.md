@@ -1,12 +1,32 @@
-### What is readability?
+# What is readability?
 > https://en.wikipedia.org/wiki/Readability
 
 
-### Flesch–Kincaid readability tests
-> https://en.wikipedia.org/wiki/Flesch–Kincaid_readability_tests
-#### The Flesch Reading Ease formula.
+# Terms Dict
 
-**Score Interpretation**
+|Abbr| Full Form|
+| ---- |-----|
+|FRES |Flesch Reading Ease Score|
+|TW|Total Words|
+|TSe|Total Sentences|
+|TSy|Total Syllables|
+
+
+
+# Flesch–Kincaid readability tests
+> https://en.wikipedia.org/wiki/Flesch–Kincaid_readability_tests
+## The Flesch Reading Ease formula.
+### Important Learnings
+* Used for identifying documents that are easier to read.
+* Higher the score - easier to read.
+* Lower the score - hard to read.
+* The highest (easiest) readability score possible is 121.22 (If all sentences consists of only one syllable words - literally impossible).
+* Used by US Department of Defence to calculate grade their docs.
+* Used in many words processors, including Grammarly.
+### Score Calculation
+`FRES = 206.835 - (1.015 * TW / TSe) - (84.6 * TSy / TW)`
+
+### Score Interpretation
 
 |Score	|School level |	Notes|
 | ------------- |-------------| -----|
@@ -18,20 +38,22 @@
 |50.0–30.0|	College	Difficult to read.||
 |30.0–0.0|	College graduate|	Very difficult to read. Best understood by university graduates.|
 
-#### The Flesch-Kincaid Grade Level.
+## The Flesch-Kincaid Grade Level.
+### Important Learnings
+* Extensively used in Education
 
 
-### The Fog Scale (Gunning FOG Formula)
+# The Fog Scale (Gunning FOG Formula)
 > https://en.wikipedia.org/wiki/Gunning_fog_index
 
-### The SMOG Index.
+# The SMOG Index.
 > https://en.wikipedia.org/wiki/SMOG
 
-### The Coleman-Liau Index.
+# The Coleman-Liau Index.
 > https://en.wikipedia.org/wiki/Coleman–Liau_index
 
-### Automated Readability Index. 
+# Automated Readability Index. 
 > https://en.wikipedia.org/wiki/Automated_readability_index
 
-### Linsear Write Formula.
+# Linsear Write Formula.
 > https://en.wikipedia.org/wiki/Linsear_Write
