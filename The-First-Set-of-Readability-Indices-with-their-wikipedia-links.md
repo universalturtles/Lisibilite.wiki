@@ -59,6 +59,7 @@
 ### Score Calculation
 `FKGL = (0.39 * TW / TSe) + (11.8 * TSy / TW) - 15.59`
 
+### Score Interpretation
 The output value when greater than 10, it means the number of years of education required to read the text. Ideally, 10 is Grade 4 for a native tongue child.
 
 # The Fog Scale (Gunning FOG Formula)
@@ -79,11 +80,59 @@ The output value when greater than 10, it means the number of years of education
 # The SMOG Index.
 > https://en.wikipedia.org/wiki/SMOG
 
+**Extensive Reading from the Source Article**
+
+### Important Learnings
+
+### Score Calculation
+
+### Score Interpretation
+
+
 # The Coleman-Liau Index.
 > https://en.wikipedia.org/wiki/Coleman–Liau_index
 
+**Extensive Reading from the Source Article**
+
+### Important Learnings
+
+### Score Calculation
+
+### Score Interpretation
+
 # Automated Readability Index. 
 > https://en.wikipedia.org/wiki/Automated_readability_index
+**Extensive Reading from the Source Article**
+
+### Important Learnings
+
+### Score Calculation
+
+### Score Interpretation
+| Score	|Age	|Grade Level|
+| ----- | ----- | ------- |
+|1	|5-6|	Kindergarten|
+|2	|6-7|	First/Second Grade|
+|3	|7-9|	Third Grade|
+|4	|9-10|	Fourth Grade|
+|5	|10-11|	Fifth Grade|
+|6	|11-12|	Sixth Grade|
+|7	|12-13|	Seventh Grade|
+|8	|13-14|	Eighth Grade|
+|9	|14-15|	Ninth Grade|
+|10|	15-16|	Tenth Grade|
+|11|	16-17|	Eleventh Grade|
+|12|	17-18|	Twelfth grade|
+|13|	18-24|	College student|
+|14|	24+	|Professor|
 
 # Linsear Write Formula.
+**Extensive Reading from the Source Article**
+
+### Important Learnings
+
+### Score Calculation
+
+### Score Interpretation
+
 > https://en.wikipedia.org/wiki/Linsear_Write
