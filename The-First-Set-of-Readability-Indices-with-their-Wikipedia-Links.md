@@ -26,6 +26,7 @@
 ## The Flesch Reading Ease formula (Alg# 1)
 **Extensive Reading and Discussion from the original source**
 > https://web.archive.org/web/20160712094308/http://www.mang.canterbury.ac.nz/writing_guide/writing/flesch.shtml
+>https://scholarworks.wmich.edu/cgi/viewcontent.cgi?referer=https://en.wikipedia.org/&httpsredir=1&article=1792&context=reading_horizons
 ### Important Learnings
 * Used for identifying documents that are easier to read.
 * Higher the score - easier to read.
@@ -141,7 +142,7 @@ The output value when greater than 10, it means the number of years of education
 **Extensive Reading from the Source Article**
 > https://ogg.osu.edu/media/documents/health_lit/WRRSMOG_Readability_Formula_G._Harry_McLaughlin__1969_.pdf
 > https://library.med.utah.edu/Patient_Ed/workshop/handouts/smog_formula.pdf
-
+>https://scholarworks.wmich.edu/cgi/viewcontent.cgi?referer=https://en.wikipedia.org/&httpsredir=1&article=1792&context=reading_horizons
 ### Important Learnings
 * SMOG is an acronym for **Simple Measure of Gobbledygook**, developed by G. Harry McLaughlin in 1969.
 * Regarded as a more accurate and more easily calculated substitute for the Gunning Fog Index.
@@ -233,9 +234,36 @@ else:
 > https://en.wikipedia.org/wiki/Fry_readability_formula
 
 **Extensive Reading from the Source Article**
-
+> https://scholarworks.wmich.edu/cgi/viewcontent.cgi?referer=https://en.wikipedia.org/&httpsredir=1&article=1792&context=reading_horizons
+> http://www.readabilityformulas.com/fry-graph-readability-formula.php
+> http://www.readabilityformulas.com/free-fry-graph-test.php
 ### Important Learnings
+* Developed by Edward Fry
+* Also referred to as Fry Readability Graph
+* Represented using a graph where, the average number of sentences v/s syllables per 100 words
+* Used for regulatory purpose such as healthcare, to ensure publications have have a level of readability accessible by a larger population
 
 ### Score Calculation
-
+```
+Step 1: Select 3 samples of 100-word passages randomly (eliminate the numbers from word count).
+Step 2: Count the number of sentences in all three 100-word passages, estimating the fraction of the last sentence to the nearest 1/10th. 
+Step 3: Count the number of syllables in all three 100-word passages. Make a table as follows:
+```
+|                    |Number of Sentences | Number of syllables|
+|--------------------|--------------------|--------------------|
+|First 100 words|||
+|Second 100 words|||
+|Third 100 words|||
+|Total|||
+|Average|||
+```
+Step 4: Enter the graph with Average Sentence Length and Number of Syllables. Plot dot where the two lines intersect. Area where dot is plotted signifies the approximate reading grade level of the content. 
+```
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fry_Graph.png/400px-Fry_Graph.png) 
+```
+Step 5: If there is a great deal of variability, more sample counts can be put into the average. 
+```
 ### Score Interpretation
+Scores that appear in the dark area (long sentences and long words) are invalid.
+
+The graph will output a number from 1 to 15 and visually plot its coordinates on a graph between two parallel lines. The number between the two parallel lines represents the U.S. grade level. For example, a score of 8 indicates that the text is understood by an average student in 8th grade.
