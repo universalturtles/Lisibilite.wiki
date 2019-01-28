@@ -10,6 +10,8 @@
 |FKGL|Flesch-Kincaid Grade Level|2||
 |GFI|Gunning Fog Index|3||
 |ARI|Automated Readability Index|4||
+|SMOG| |5||
+|CLI|Coleman-Liau Index|6||
 |TW|Total Words|1,2,3||
 |TSe|Total Sentences|1,2,3||
 |TSy|Total Syllables|1,2,3||
@@ -150,17 +152,34 @@ The output value when greater than 10, it means the number of years of education
 
 ### Score Interpretation
 
-
-# The Coleman-Liau Index.
+# The Coleman-Liau Index (Alg# 6)
 > https://en.wikipedia.org/wiki/Coleman–Liau_index
 
 **Extensive Reading from the Source Article**
+> https://psycnet.apa.org/record/1975-22007-001 (Paid Article)
 
 ### Important Learnings
+* To gauge the **understandability** of the text
+* Output's approximate US Grade required to read the text
+* Uses TCh like ARI and unlike other Algos.
+* Well suited for Computerized scoring since it uses TCh over TSy.
+
 
 ### Score Calculation
+`CLI = (0.0588 * ACh) - (0.296 * ASe) - 15.8`
+
+`ACh = TCh / TW * 100`
+
+`ASe = TSe / TW * 100`
+
+**Simplified Formula**
+`CLI = [0.0588 * (TCh / TW * 100)] - [0.296 * (TSe / TW * 100)] - 15.8`
 
 ### Score Interpretation
+Can make use of the interpretation of ARI
+> https://github.com/ats0stv/Lisibilite/wiki/The-First-Set-of-Readability-Indices-with-their-wikipedia-links#score-interpretation-3
+
+
 
 # Linsear Write Formula.
 > https://en.wikipedia.org/wiki/Linsear_Write
