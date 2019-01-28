@@ -68,6 +68,9 @@ The output value when greater than 10, it means the number of years of education
 # The Fog Scale (Gunning FOG Formula)
 > https://en.wikipedia.org/wiki/Gunning_fog_index
 
+**Extensive Reading from the Source Article**
+> http://www.readabilityformulas.com/gunning-fog-readability-formula.php
+
 ## The Gunning Fog Index (Alg# 3)
 ### Important Learnings
 * Estimates the years of formal education a person needs to understand the text on the first reading.
@@ -130,7 +133,7 @@ The output value when greater than 10, it means the number of years of education
 |13|	18-24|	College student|
 |14|	24+	|Professor|
 
-# The SMOG Index.
+# The SMOG Index (Alg# 5)
 > https://en.wikipedia.org/wiki/SMOG
 
 **Extensive Reading from the Source Article**
