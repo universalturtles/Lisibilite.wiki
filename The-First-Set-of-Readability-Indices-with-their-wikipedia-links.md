@@ -10,7 +10,7 @@
 |FKGL|Flesch-Kincaid Grade Level|2||
 |GFI|Gunning Fog Index|3||
 |ARI|Automated Readability Index|4||
-|SMOG| |5||
+|SMOG|Simple Measure of Gobbledygook|5||
 |CLI|Coleman-Liau Index|6||
 |TW|Total Words|1,2,3,4,6||
 |TSe|Total Sentences|1,2,3,4,6||
