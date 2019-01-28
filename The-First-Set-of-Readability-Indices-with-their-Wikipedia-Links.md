@@ -138,6 +138,7 @@ The output value when greater than 10, it means the number of years of education
 
 **Extensive Reading from the Source Article**
 > https://ogg.osu.edu/media/documents/health_lit/WRRSMOG_Readability_Formula_G._Harry_McLaughlin__1969_.pdf
+> https://library.med.utah.edu/Patient_Ed/workshop/handouts/smog_formula.pdf
 
 ### Important Learnings
 * SMOG is an acronym for **Simple Measure of Gobbledygook**, developed by G. Harry McLaughlin in 1969.
