@@ -13,6 +13,7 @@
 |SMOG|Simple Measure of Gobbledygook|5||
 |CLI|Coleman-Liau Index|6||
 |LWS|Linsear Write Score|7||
+|FRY|Fry Readability Formula|8||
 |IS|Intermediate Score (LWS)|7||
 |TW|Total Words|1,2,3,4,6,7||
 |TSe|Total Sentences|1,2,3,4,5,6,7||
@@ -244,7 +245,7 @@ else:
 
 ### Score Calculation
 ```
-Step 1: Select 3 samples of 100-word passages randomly (eliminate the numbers from word count).
+Step 1: Select 3 samples of 100-word passages randomly (eliminate the numbers from word count), in the beginning, middle and end, using no proper nouns.
 Step 2: Count the number of sentences in all three 100-word passages, estimating the fraction of the last sentence to the nearest 1/10th. 
 Step 3: Count the number of syllables in all three 100-word passages. Make a table as follows:
 ```
@@ -256,7 +257,7 @@ Step 3: Count the number of syllables in all three 100-word passages. Make a tab
 |Total|||
 |Average|||
 ```
-Step 4: Enter the graph with Average Sentence Length and Number of Syllables. Plot dot where the two lines intersect. Area where dot is plotted signifies the approximate reading grade level of the content. 
+Step 4: Enter the graph with Average Sentence Length and Average Number of Syllables. Plot dot where the two lines intersect. Area where dot is plotted signifies the approximate reading grade level of the content. 
 ```
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Fry_Graph.png/400px-Fry_Graph.png) 
 ```
