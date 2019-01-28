@@ -173,6 +173,7 @@ The output value when greater than 10, it means the number of years of education
 `ASe = TSe / TW * 100`
 
 **Simplified Formula**
+
 `CLI = [0.0588 * (TCh / TW * 100)] - [0.296 * (TSe / TW * 100)] - 15.8`
 
 ### Score Interpretation
