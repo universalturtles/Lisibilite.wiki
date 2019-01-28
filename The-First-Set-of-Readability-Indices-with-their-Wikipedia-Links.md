@@ -230,7 +230,7 @@ else:
 > Need to decide. No clear information available.
 
 
-# Fry Readability Formula (Alg# )
+# Fry Readability Formula (Alg# 8)
 > https://en.wikipedia.org/wiki/Fry_readability_formula
 
 **Extensive Reading from the Source Article**
