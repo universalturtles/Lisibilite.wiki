@@ -13,9 +13,9 @@
 |SMOG|Simple Measure of Gobbledygook|5||
 |CLI|Coleman-Liau Index|6||
 |TW|Total Words|1,2,3,4,6||
-|TSe|Total Sentences|1,2,3,4,6||
+|TSe|Total Sentences|1,2,3,4,5,6||
 |TSy|Total Syllables|1,2,3||
-|TCW|Total Complex Words|3|Words having three or more syllables|
+|TCW|Total Complex Words|3,5|Words having three or more syllables|
 |TCh|Total Characters|4,6|Both letters and numbers|
 
 
