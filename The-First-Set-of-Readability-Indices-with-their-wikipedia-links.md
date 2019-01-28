@@ -4,15 +4,15 @@
 
 # Terms Dict
 
-|Abbr| Full Form|Applicable Algo #|
-| ---- |-----|-----|
-|FRES |Flesch Reading Ease Score|1|
-|TW|Total Words|1,2,3|
-|TSe|Total Sentences|1,2,3|
-|TSy|Total Syllables|1,2,3|
-|TCW|Total Complex Words|3|
-|FKGL|Flesch-Kincaid Grade Level|2|
-|GFI|Gunning Fog Index|3|
+|Abbr| Full Form|Applicable Algo #|Comments / Notes|
+| ---- |-----|-----|----|
+|FRES |Flesch Reading Ease Score|1||
+|TW|Total Words|1,2,3||
+|TSe|Total Sentences|1,2,3||
+|TSy|Total Syllables|1,2,3||
+|TCW|Total Complex Words|3||
+|FKGL|Flesch-Kincaid Grade Level|2||
+|GFI|Gunning Fog Index|3||
 
 
 
