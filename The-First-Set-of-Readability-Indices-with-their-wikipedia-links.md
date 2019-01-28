@@ -143,6 +143,8 @@ The output value when greater than 10, it means the number of years of education
 |14|	24+	|Professor|
 
 # Linsear Write Formula.
+> https://en.wikipedia.org/wiki/Linsear_Write
+
 **Extensive Reading from the Source Article**
 
 ### Important Learnings
@@ -151,4 +153,13 @@ The output value when greater than 10, it means the number of years of education
 
 ### Score Interpretation
 
-> https://en.wikipedia.org/wiki/Linsear_Write
+# Fry Readability Formula (Alg# )
+> https://en.wikipedia.org/wiki/Fry_readability_formula
+
+**Extensive Reading from the Source Article**
+
+### Important Learnings
+
+### Score Calculation
+
+### Score Interpretation
