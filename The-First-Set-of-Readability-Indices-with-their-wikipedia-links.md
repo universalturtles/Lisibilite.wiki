@@ -154,6 +154,22 @@ The output value when greater than 10, it means the number of years of education
 `SMOG = [ 1.0430 *  √ ( TCW * ( 30 / TSe ) ) ] + 3.1291`
 
 ### Score Interpretation
+|Total Polysyllabic Word Count | Approximate Grade Level (+1.5 Grades)|
+|------------------------------|--------------------------------------|
+|1 - 6    | 5 |
+|7 - 12   | 6 |
+|13 - 20  | 7 |
+|21 - 30  | 8 |
+|31 - 42  | 9 |
+|43 - 56  | 10|
+|57 - 72  | 11|
+|73 - 90  | 12|
+|91 - 110 | 13|
+|111 - 132| 14|
+|133 - 156| 15|
+|157 - 182| 16|
+|183 - 210| 17|
+|211 - 240| 18|
 
 # The Coleman-Liau Index (Alg# 6)
 > https://en.wikipedia.org/wiki/Coleman–Liau_index
