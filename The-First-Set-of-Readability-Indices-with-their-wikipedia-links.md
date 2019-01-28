@@ -12,11 +12,11 @@
 |ARI|Automated Readability Index|4||
 |SMOG| |5||
 |CLI|Coleman-Liau Index|6||
-|TW|Total Words|1,2,3||
-|TSe|Total Sentences|1,2,3||
+|TW|Total Words|1,2,3,4,6||
+|TSe|Total Sentences|1,2,3,4,6||
 |TSy|Total Syllables|1,2,3||
 |TCW|Total Complex Words|3||
-|TCh|Total Characters|4|Both letters and numbers|
+|TCh|Total Characters|4,6|Both letters and numbers|
 
 
 # Flesch–Kincaid readability tests
