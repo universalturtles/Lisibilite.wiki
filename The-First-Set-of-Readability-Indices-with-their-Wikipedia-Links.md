@@ -12,12 +12,14 @@
 |ARI|Automated Readability Index|4||
 |SMOG|Simple Measure of Gobbledygook|5||
 |CLI|Coleman-Liau Index|6||
-|TW|Total Words|1,2,3,4,6||
-|TSe|Total Sentences|1,2,3,4,5,6||
-|TSy|Total Syllables|1,2,3||
-|TCW|Total Complex Words|3,5|Words having three or more syllables. Also called as _polysyllables_.|
+|LWS|Linsear Write Score|7||
+|IS|Intermediate Score (LWS)|7||
+|TW|Total Words|1,2,3,4,6,7||
+|TSe|Total Sentences|1,2,3,4,5,6,7||
+|TSy|Total Syllables|1,2,3|All numeric words are said to one syllable|
+|TCW|Total Complex Words|3,5,7|Words having three or more syllables. Also called as _polysyllables_|
+|TEW|Total Easy Words|7|Words having 2 or less syllables|
 |TCh|Total Characters|4,6|Both letters and numbers|
-
 
 # Flesch–Kincaid readability tests
 > https://en.wikipedia.org/wiki/Flesch–Kincaid_readability_tests
@@ -200,18 +202,32 @@ The output value when greater than 10, it means the number of years of education
 Can make use of the interpretation of ARI
 > https://github.com/ats0stv/Lisibilite/wiki/The-First-Set-of-Readability-Indices-with-their-wikipedia-links#score-interpretation-3
 
-
-
-# Linsear Write Formula.
+# Linsear Write Formula (Alg# 7)
 > https://en.wikipedia.org/wiki/Linsear_Write
 
 **Extensive Reading from the Source Article**
+> https://web.archive.org/web/20080111064508/http://www.arkbar.com/Ark_Lawyer_Mag/Articles/JURYFall02.html
+> https://web.archive.org/web/20080324025004/http://oleandersolutions.com/linsearwrite.html
 
 ### Important Learnings
+* Developed by Rudolf Flesch in 1940s for the US Air Force
+* Primarily used by the US Air Force to gauge technical docs
+* Also used to gauge whether Jury instructions are readable by the public
+* Packages available in koRpus R library and textstat Python library
 
 ### Score Calculation
 
+`IS = {[1 * (TEW / TW * 100)] + [3 * (TCW / TW * 100)]} / (TSe / TW * 100)`
+
+```
+if IS > 20:
+	LWS = IS / 2
+else:
+	LWS = (IS - 2) / 2
+```
 ### Score Interpretation
+> Need to decide. No clear information available.
+
 
 # Fry Readability Formula (Alg# )
 > https://en.wikipedia.org/wiki/Fry_readability_formula
