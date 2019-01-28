@@ -26,7 +26,7 @@
 * Used for identifying documents that are easier to read.
 * Higher the score - easier to read.
 * Lower the score - hard to read.
-* The highest (easiest) readability score possible is 121.22 (If all sentences consists of only one syllable words - literally impossible).
+* The highest (easiest) readability score possible is 121.22 (If all sentences consist of only one syllable words - literally impossible).
 * Used by US Department of Defence to calculate grade their docs.
 * Used in many words processors, including Grammarly.
 
@@ -132,17 +132,21 @@ The output value when greater than 10, it means the number of years of education
 > https://en.wikipedia.org/wiki/SMOG
 
 **Extensive Reading from the Source Article**
+> https://ogg.osu.edu/media/documents/health_lit/WRRSMOG_Readability_Formula_G._Harry_McLaughlin__1969_.pdf
 
 ### Important Learnings
-* SMOG is an acronym for Simple Measure of Gobbledygook, developed by G. Harry McLaughlin as a more accurate and more easily calculated substitute for the Gunning fog index and published in 1969.
+* SMOG is an acronym for **Simple Measure of Gobbledygook**, developed by G. Harry McLaughlin in 1969.
+* Regarded as a more accurate and more easily calculated substitute for the Gunning Fog Index.
 * A measure of readability that estimates the years of education needed to understand a piece of writing. 
-* SMOG is widely used, particularly for checking health messages.
+* SMOG is widely used for checking health messages.
+* A 2010 study published in the Journal of the Royal College of Physicians of Edinburgh stated that “SMOG should be the preferred measure of readability when evaluating consumer-oriented healthcare material.”
+* The study also found that “The Flesch-Kincaid formula significantly underestimated reading difficulty compared with the gold standard SMOG formula.”
 * The SMOG grade yields a 0.985 correlation with a standard error of 1.5159 grades with the grades of readers who had 100% comprehension of test materials.
-* A 2010 study published in the Journal of the Royal College of Physicians of Edinburgh stated that “SMOG should be the preferred measure of readability when evaluating consumer-oriented healthcare material.” The study found that “The Flesch-Kincaid formula significantly underestimated reading difficulty compared with the gold standard SMOG formula.”
 * Applying SMOG to other languages lacks statistical validity.
 * To make calculating a text's readability as simple as possible an approximate formula was also given — count the words of three or more syllables in three 10-sentence samples, estimate the count's square root (from the nearest perfect square), and add 3.
 
 ### Score Calculation
+`SMOG = [ 1.0430 *  √ ( TCW * ( 30 / TSe ) ) ] + 3.1291`
 
 ### Score Interpretation
 
