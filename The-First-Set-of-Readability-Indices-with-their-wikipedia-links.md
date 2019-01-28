@@ -7,13 +7,14 @@
 |Abbr| Full Form|Applicable Algo #|Comments / Notes|
 | ---- |-----|-----|----|
 |FRES |Flesch Reading Ease Score|1||
+|FKGL|Flesch-Kincaid Grade Level|2||
+|GFI|Gunning Fog Index|3||
+|ARI|Automated Readability Index|4||
 |TW|Total Words|1,2,3||
 |TSe|Total Sentences|1,2,3||
 |TSy|Total Syllables|1,2,3||
 |TCW|Total Complex Words|3||
-|FKGL|Flesch-Kincaid Grade Level|2||
-|GFI|Gunning Fog Index|3||
-
+|TCh|Total Characters|4|Both letters and numbers|
 
 
 # Flesch–Kincaid readability tests
@@ -93,6 +94,40 @@ The output value when greater than 10, it means the number of years of education
 |7 |  Seventh Grade
 |6 |  Sixth Grade
 
+# Automated Readability Index (Alg# 4)
+> https://en.wikipedia.org/wiki/Automated_readability_index
+
+**Extensive Reading from the Source Article**
+> https://apps.dtic.mil/dtic/tr/fulltext/u2/667273.pdf
+
+### Important Learnings
+* Used to gauge the understandability of the text
+* Produces the approximate US Grade level required to study the text
+* Nondiscrete scores are always **rounded**
+* ARI, along with the Coleman–Liau, is the only two that relies on a factor of characters per word.
+* More suited for computerized calculation since it relies on TCh, TW, and TS rather than TSy as a factor (ref Terms Dict).
+
+### Score Calculation
+`ARI = (4.71 * TCh * TW) + (0.5 * TW * TSe) - 41.43`
+
+### Score Interpretation
+| Score	|Age	|Grade Level|
+| ----- | ----- | ------- |
+|1	|5-6|	Kindergarten|
+|2	|6-7|	First/Second Grade|
+|3	|7-9|	Third Grade|
+|4	|9-10|	Fourth Grade|
+|5	|10-11|	Fifth Grade|
+|6	|11-12|	Sixth Grade|
+|7	|12-13|	Seventh Grade|
+|8	|13-14|	Eighth Grade|
+|9	|14-15|	Ninth Grade|
+|10|	15-16|	Tenth Grade|
+|11|	16-17|	Eleventh Grade|
+|12|	17-18|	Twelfth grade|
+|13|	18-24|	College student|
+|14|	24+	|Professor|
+
 # The SMOG Index.
 > https://en.wikipedia.org/wiki/SMOG
 
@@ -115,32 +150,6 @@ The output value when greater than 10, it means the number of years of education
 ### Score Calculation
 
 ### Score Interpretation
-
-# Automated Readability Index. 
-> https://en.wikipedia.org/wiki/Automated_readability_index
-**Extensive Reading from the Source Article**
-
-### Important Learnings
-
-### Score Calculation
-
-### Score Interpretation
-| Score	|Age	|Grade Level|
-| ----- | ----- | ------- |
-|1	|5-6|	Kindergarten|
-|2	|6-7|	First/Second Grade|
-|3	|7-9|	Third Grade|
-|4	|9-10|	Fourth Grade|
-|5	|10-11|	Fifth Grade|
-|6	|11-12|	Sixth Grade|
-|7	|12-13|	Seventh Grade|
-|8	|13-14|	Eighth Grade|
-|9	|14-15|	Ninth Grade|
-|10|	15-16|	Tenth Grade|
-|11|	16-17|	Eleventh Grade|
-|12|	17-18|	Twelfth grade|
-|13|	18-24|	College student|
-|14|	24+	|Professor|
 
 # Linsear Write Formula.
 > https://en.wikipedia.org/wiki/Linsear_Write
