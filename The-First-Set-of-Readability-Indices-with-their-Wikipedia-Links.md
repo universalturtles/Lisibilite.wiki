@@ -238,9 +238,8 @@ else:
 > http://www.readabilityformulas.com/fry-graph-readability-formula.php
 > http://www.readabilityformulas.com/free-fry-graph-test.php
 ### Important Learnings
-* Developed by Edward Fry
-* Also referred to as Fry Readability Graph
-* Represented using a graph where, the average number of sentences v/s syllables per 100 words
+* Developed by Edward Fry in 1968, also known as Fry Readability Graph
+* Represented using a graph of the average number of sentences (y-axis) v/s syllables per 100 words (x-axis)
 * Used for regulatory purpose such as healthcare, to ensure publications have have a level of readability accessible by a larger population
 
 ### Score Calculation
