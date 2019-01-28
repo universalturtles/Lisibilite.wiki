@@ -15,7 +15,7 @@
 |TW|Total Words|1,2,3,4,6||
 |TSe|Total Sentences|1,2,3,4,5,6||
 |TSy|Total Syllables|1,2,3||
-|TCW|Total Complex Words|3,5|Words having three or more syllables|
+|TCW|Total Complex Words|3,5|Words having three or more syllables. Also called as _polysyllables_.|
 |TCh|Total Characters|4,6|Both letters and numbers|
 
 
