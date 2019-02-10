@@ -1,8 +1,13 @@
 # MVP
 
-TBD
+* A Web UI where a user can paste a block of text and when clicked submit gives back the readability scores
+> The readability scores should be easily understandable and a graph possibly
+> Display the text is suitable for what age
+* An API that can be access to post a text and gives back a readability score JSON
+> Should have token access and should be rate limited
+* Users should be able to sign-up and see history of submitted text after sign-in
 
-# First Cut
+# First Thoughts
 
 * An elegant responsive web application where the user can upload a Doc, PDF or text file and view the readability metrics.
 * A user should be able to download a well-formatted report in PDF with a custom headline and the metrics of the uploaded document
